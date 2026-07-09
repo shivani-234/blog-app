@@ -37,6 +37,7 @@ app.use(express.json())
 app.get('/home',(req,res)=>{
     res.status(200).send('it is the api')
 })
+
 // to establiush the mongodb connection with express
 mongoose.connect(process.env.MONGO_URI)
 .then(()=>{
